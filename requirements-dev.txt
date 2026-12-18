@@ -1,0 +1,3 @@
+# Local development and tests. Not deployed.
+-r requirements.txt
+pytest>=8.0

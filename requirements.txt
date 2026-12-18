@@ -1,0 +1,2 @@
+# Runtime dependencies, installed by Azure during deployment.
+azure-functions>=1.21.0
