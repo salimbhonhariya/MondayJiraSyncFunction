@@ -172,6 +172,7 @@ Each piece was built so it can be swapped on its own:
 | `WEBHOOK_SIGNING_SECRET` app setting | Key Vault reference in the app setting | Azure configuration |
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
  How to see test ui:
+
  Run this command at terminal: and you will see test ui open at https://monday-jira-sync-19141.azurewebsites.net/api/test-ui?code=KjHyjnn3SJxTJ4GONYOLc9-mjnFKPYxRn2jfwnwqZ7TQAzFuGfnFcg==
  here is command:
  $key = az functionapp keys list -n monday-jira-sync-19141 -g monday-jira-sync-rg --query functionKeys.default -o tsv
