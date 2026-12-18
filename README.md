@@ -170,3 +170,13 @@ Each piece was built so it can be swapped on its own:
 | Name-based assignee matching | User directory lookup (monday.com user ID ⇄ Jira accountId) | `mappers.py` |
 | Inbound webhooks trusted after the function key | Verify monday.com's JWT `Authorization` header and Jira's webhook secret signature | `handlers.py` |
 | `WEBHOOK_SIGNING_SECRET` app setting | Key Vault reference in the app setting | Azure configuration |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ How to see test ui:
+ Run this command at terminal: and you will see test ui open at https://monday-jira-sync-19141.azurewebsites.net/api/test-ui?code=KjHyjnn3SJxTJ4GONYOLc9-mjnFKPYxRn2jfwnwqZ7TQAzFuGfnFcg==
+ here is command:
+ $key = az functionapp keys list -n monday-jira-sync-19141 -g monday-jira-sync-rg --query functionKeys.default -o tsv
+Start-Process "https://monday-jira-sync-19141.azurewebsites.net/api/test-ui?code=$key"
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+<img width="1910" height="842" alt="1" src="https://github.com/user-attachments/assets/820e9ddf-dcd7-4d54-9946-2515ce9a6ef6" />
+<img width="1910" height="842" alt="2" src="https://github.com/user-attachments/assets/dcb8a8ff-f506-451e-9c0a-e9e72ab350cb" />
+
